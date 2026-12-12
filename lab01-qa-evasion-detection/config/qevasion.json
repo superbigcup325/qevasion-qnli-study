@@ -1,0 +1,10 @@
+{
+  "dataset": "ailsntua/QEvasion",
+  "fields": {"text_a": "question", "text_b": "interview_answer", "label": "clarity_label"},
+  "groups": ["president", "title", "date"],
+  "labels": {
+    "Clear Reply": "Clear Reply",
+    "Ambivalent": "Ambivalent",
+    "Clear Non-Reply": "Clear Non-Reply"
+  }
+}

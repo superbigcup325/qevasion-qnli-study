@@ -1,0 +1,9 @@
+majority                 n=308  sha256=b8984894ba1ad1da6819075d7ca0836bcc98d679c2fc4d4eee15c08be2b1ce81
+tfidf_uni_none           n=308  sha256=57c3931297698a7f69f207d096b9de56eb4f222bbaa2ba678a2d2a577d50b0b9
+tfidf_uni_balanced       n=308  sha256=1f5b13573487c34702ab1d541d45a1fde66c45a9d0a7e90a0cb05a41d8b768d3
+tfidf_uni_bi_none        n=308  sha256=22e1db815c2639272e2d494561350382b628a33714fe3aab3118b80cfc42e450
+tfidf_uni_bi_balanced    n=308  sha256=8898d749ec06ed988b73ffc6e653f51514cab2bd6289955892ccdf57e3d3b9e3
+bge_concat               n=308  sha256=2a13b6ea9a9f9a56fe8330dc961a2af6a0b7485b4220fb0ee7546670e3396e5b
+bge_balanced             n=308  sha256=894b7e4bf3049dcf588865abeef2dd46ed60aa42d6db46ee33e2467700115023
+两次独立进程生成的全部预测文件逐字节一致。
+官方测试标签、样本顺序、类别概率、总体与类别级指标、混淆矩阵已核对。

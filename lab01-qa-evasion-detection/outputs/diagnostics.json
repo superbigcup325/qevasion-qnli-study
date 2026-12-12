@@ -1,0 +1,83 @@
+{
+  "model": "bge_concat",
+  "label_order": [
+    "Ambivalent",
+    "Clear Reply",
+    "Clear Non-Reply"
+  ],
+  "confusion_matrix": [
+    [
+      118,
+      64,
+      24
+    ],
+    [
+      36,
+      38,
+      5
+    ],
+    [
+      3,
+      2,
+      18
+    ]
+  ],
+  "overall": {
+    "rows": 308,
+    "correct": 174,
+    "accuracy": 0.564935064935065,
+    "macro_f1": 0.5265746672602112,
+    "support": {
+      "Ambivalent": 206,
+      "Clear Reply": 79,
+      "Clear Non-Reply": 23
+    }
+  },
+  "train_median_answer_words": 207.0,
+  "groups": {
+    "seen_url": {
+      "rows": 118,
+      "correct": 71,
+      "accuracy": 0.6016949152542372,
+      "macro_f1": 0.5113851468721285,
+      "support": {
+        "Ambivalent": 81,
+        "Clear Reply": 28,
+        "Clear Non-Reply": 9
+      }
+    },
+    "unseen_url": {
+      "rows": 190,
+      "correct": 103,
+      "accuracy": 0.5421052631578948,
+      "macro_f1": 0.5280965391621129,
+      "support": {
+        "Ambivalent": 125,
+        "Clear Reply": 51,
+        "Clear Non-Reply": 14
+      }
+    },
+    "above_train_median_words": {
+      "rows": 192,
+      "correct": 115,
+      "accuracy": 0.5989583333333334,
+      "macro_f1": 0.5147592647592648,
+      "support": {
+        "Ambivalent": 139,
+        "Clear Reply": 47,
+        "Clear Non-Reply": 6
+      }
+    },
+    "at_most_train_median_words": {
+      "rows": 116,
+      "correct": 59,
+      "accuracy": 0.5086206896551724,
+      "macro_f1": 0.5102852241188588,
+      "support": {
+        "Ambivalent": 67,
+        "Clear Reply": 32,
+        "Clear Non-Reply": 17
+      }
+    }
+  }
+}
